@@ -1,6 +1,8 @@
 # PREPARATION AND RUNNING THE SCRIPT:
 
-Copy the master directory or clone this repository to your target machine enter the new UbuntuBind folder and make the UbuntuBind.sh executable with sudo a+x UbuntuBind.sh
+Copy the master directory or clone this repository to your target machine enter the new UbuntuBind folder and make the rhelbind or ubuntubind.sh executable with 
+
+$sudo a+x <version>bind.sh
 
 Make adjustments to the sssd.conf file: Nano or vim the sssd.conf file and change any mention of "AD.COMPANY.COM" to your active directory domain target address. Capitalize the full caps instance of the term. save changes and execute the script from the directory, and follow the prompts. There are at least 4 places where you will need to acknowledge or interact with the script, and there are portions where it will wait for you to confirm that you have made changes to your domain structure.
 
